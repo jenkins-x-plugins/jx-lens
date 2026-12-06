@@ -1,5 +1,9 @@
 # Lens Extension for working with Jenkins X
 
+> **Deprecated and unsupported:** This extension does not work with Lens v6 and
+> later. The Tekton breakpoints it relies on no longer function after the move
+> to upstream Tekton. The repository is retained for historical reference.
+
 This extension improves the UX around working with pipelines and preview environments.
 
 ## Install
